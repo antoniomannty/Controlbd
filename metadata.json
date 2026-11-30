@@ -1,0 +1,8 @@
+{
+  "name": "BaseCore PHP BD",
+  "description": "Plataforma de gestión de bases de datos, autenticación segura, administración de permisos RBAC y proyecto PHP PDO exportable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
